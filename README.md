@@ -1,2 +1,14 @@
-# personal_voice_assistant
-Python-based voice assistant that executes system commands using speech input. Integrates speech recognition and text-to-speech to perform tasks such as opening applications, searching the web, and retrieving information through voice interaction.
+# Personal Voice Assistant for Laptop
+
+A Python-based voice assistant that allows users to interact with their laptop using voice commands. The assistant can execute system tasks, open applications, perform web searches, and provide information through speech interaction.
+
+## Features
+- Voice command recognition
+- Open applications using voice
+- Perform web searches
+- Text-to-speech responses
+
+## Technologies Used
+- Python
+- SpeechRecognition
+- Pyttsx3
